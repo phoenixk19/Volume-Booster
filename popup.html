@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Volume Booster</title>
+  <style>
+    body {
+      width: 250px;
+      font-family: 'Inter', sans-serif;
+      text-align: center;
+      background-color: #1a1a1a;
+      color: #e0e0e0;
+      padding: 1rem;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+    h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 600;
+    }
+    .volume-control {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      width: 100%;
+    }
+    #volumeSlider {
+      width: 100%;
+      -webkit-appearance: none;
+      height: 8px;
+      background: #444;
+      outline: none;
+      opacity: 0.7;
+      transition: opacity .2s;
+      border-radius: 4px;
+    }
+    #volumeSlider:hover {
+      opacity: 1;
+    }
+    #volumeSlider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #8855ff;
+      cursor: pointer;
+    }
+    #volumeValue {
+      min-width: 45px;
+      text-align: right;
+      font-size: 1rem;
+      font-weight: bold;
+      color: #fff;
+    }
+    .info {
+      font-size: 0.8rem;
+      color: #999;
+    }
+    .reset-btn {
+      background-color: #8855ff;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background-color 0.2s ease-in-out;
+    }
+    .reset-btn:hover {
+      background-color: #6a33c2;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Volume Booster</h2>
+    <div class="volume-control">
+      <input type="range" id="volumeSlider" min="100" max="600" value="100">
+      <span id="volumeValue">100%</span>
+    </div>
+    <div class="info">
+      Drag the slider to boost the volume.
+      <br>
+      Be careful not to damage your speakers!
+    </div>
+    <button id="resetBtn" class="reset-btn">Reset Volume</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
