@@ -18,8 +18,8 @@
 
 <h2>Installation</h2>
 <h3>1. Clone the repository</h3>
-<pre><code>git clone https://github.com/your-username/your-repo-name.git</code></pre>
-<p>(Replace with your actual GitHub repository URL.)</p>
+<pre><code>git clone https://github.com/phoenixk19/Volume-Booster.git</code></pre>
+<p>https://github.com/phoenixk19/Volume-Booster</p>
 <h3>2. Load the extension in Chrome</h3>
 <ul>
     <li>Open Chrome and go to <code>chrome://extensions</code>.</li>
